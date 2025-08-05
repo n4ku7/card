@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fefefe;
+    color: #1b2a49;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    background-color: #ddeeff;
+    padding: 2rem;
+    width: 100%;
+    border-bottom: 2px solid #aaccee;
+}
+
+header h1 {
+    margin: 0;
+    color: #1f3c88;
+    font-size: 2.2rem;
+}
+
+main.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    width: 100%;
+    justify-content: center;
+    padding: 3rem 2rem;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 2px solid #bfd6f8;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(40, 80, 130, 0.08);
+    padding: 1.5rem;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 24px rgba(27, 58, 102, 0.25);
+    border-color: #8baee8;
+}
+
+.card h2 {
+    color: #24428e;
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+}
+
+.card p {
+    color: #2e3d63;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.card a {
+    text-decoration: none;
+    display: block;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    background-color: #e6eefb;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
